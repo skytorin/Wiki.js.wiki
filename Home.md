@@ -1,1 +1,1 @@
-Welcome to the Wiki.js wiki!
+Welcome to the Wiki.js
